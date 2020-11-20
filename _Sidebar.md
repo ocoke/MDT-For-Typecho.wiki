@@ -1,3 +1,4 @@
+* [Docs(Home)](https://github.com/oCoke/MDT-For-Typecho/wiki)
 * [Demo(MDT Blog)](https://mdt.hifun.site)
 * [Repo](https://github.com/oCoke/MDT-For-Typecho)
 * [Issue](https://github.com/oCoke/MDT-For-Typecho/issues)
